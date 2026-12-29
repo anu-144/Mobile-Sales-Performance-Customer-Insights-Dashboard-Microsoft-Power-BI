@@ -1,2 +1,25 @@
-# Mobile-Sales-Performance-Customer-Insights-Dashboard-Microsoft-Power-BI
-Developed an interactive Power BI dashboard to analyse mobile sales performance across brands, products, cities, and time periods. Tracks key KPIs such as total revenue, transactions, quantity sold, and average sales value, while providing insights into customer ratings, purchasing patterns, and payment preferences.
+# Mobile Sales Performance & Customer Insights Dashboard
+
+## Project Overview
+Developed an interactive Power BI dashboard to analyse mobile sales performance across brands, products, cities, and time periods.
+
+## Tools & Technologies
+- Microsoft Power BI
+- Power Query
+- DAX
+- Microsoft Excel
+
+## Key Performance Indicators
+- Total Revenue
+- Total Transactions
+- Quantity Sold
+- Average Sales Value
+
+## Key Features
+- Analysed sales trends across brands, products, and geographical regions.
+- Evaluated customer ratings and payment preferences.
+- Compared sales performance across different time periods.
+- Created interactive visualizations to identify business trends and customer purchasing patterns.
+
+## Project File
+Download the `.pbix` file from this repository and open it using Microsoft Power BI Desktop.
